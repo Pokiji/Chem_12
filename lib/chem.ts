@@ -102,6 +102,7 @@ export function buildAtom(protons: number, neutrons: number, electrons: number) 
   if (electrons < 0 || electrons > protons + 1) {
     throw new RangeError('The builder supports electron counts from zero to one above the proton count.')
   }
+  
   const element = elements[protons - 1]
   const massNumber = protons + neutrons
   const known = element.knownIsotopes.includes(massNumber)
